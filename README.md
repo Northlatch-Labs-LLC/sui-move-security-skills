@@ -54,16 +54,15 @@ trust does not have to be extended past that:
   frontmatter, and that no skill file contains `curl`, `wget`, `sh -c`, or any other network
   fetch. The script's own output is the audit trail — read it before you install anything.
 
-## Licence
+## License
 
 **CC-BY-SA-4.0** — Attribution-ShareAlike 4.0 International. Full text: [`LICENSE`](LICENSE),
 fetched from [creativecommons.org/licenses/by-sa/4.0/legalcode](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
 Use, adapt and redistribute any skill in this pack, including commercially, provided you
 credit Northlatch Labs LLC and license your derivative under the same terms. This mirrors
-the licence Trail of Bits uses for its own published security methodology; a public
-detector pack is a deliberate exception to this company's default of proprietary skills
-(engineering workstream A1, decided 2026-09-04), attribution kept and forks kept open by
-the share-alike term.
+the license Trail of Bits uses for its own published security methodology; a public
+detector pack is a deliberate exception to this company's default of proprietary skills,
+attribution kept and forks kept open by the share-alike term.
 
 ## Attribution
 
@@ -73,16 +72,17 @@ root-cause facts in `skills/checked-shlw-overflow/references/cetus-root-cause.md
 from public post-incident write-ups, each cited by URL, with no more than a short quoted
 fragment from any one source.
 
-## The funnel
+## Continuous CI Verification
 
-These skills catch what a human reviewer or these skills' own method would catch by reading
-the code. They do not run your test suite through mutation, they do not check a deployed
-digest against source, and they do not watch an upgrade for drift. That is
+These skills catch what a human reviewer or static pattern pass would catch by reading
+the code. They do not run your test suite through mutation, check a deployed bytecode
+digest against source, or watch an upgrade for drift. That is
 **[ProtocolX Verify](https://github.com/Northlatch-Labs-LLC/protocolx-verify)** — five
 gates in your own CI (build, deployed-digest guard, tests, framework pin, mutation smoke),
-free for one public repository, $149/repo/month beyond that. Start with these skills; when
-you want the same discipline running on every pull request, that is what Verify is for.
+free for self-hosted CI against your own public or private code under the BUSL-1.1
+Additional Use Grant, with managed hosted runners and first reports quoted upon inquiry via
+[northlatch.tech/contact](https://northlatch.tech/contact#topic-verify).
 
 ---
 
-**Northlatch Labs LLC** — [weir.social](https://weir.social) · [protocolx.io](https://protocolx.io)
+**Northlatch Labs LLC** — [northlatch.tech](https://northlatch.tech) · [projectxprotocol.dev](https://projectxprotocol.dev)
